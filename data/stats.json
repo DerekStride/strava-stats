@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-11-08T04:48:18Z",
+  "generated_at": "2026-11-15T05:08:38Z",
   "activities": [
+    {
+      "date": "2026-11-09",
+      "type": "WeightTraining",
+      "name": "Evening Weight Training",
+      "distance_km": 0.0,
+      "moving_time_minutes": 25,
+      "elevation_gain_meters": 0
+    },
     {
       "date": "2026-11-02",
       "type": "Run",
@@ -3531,9 +3539,9 @@
     }
   ],
   "totals": {
-    "count": 441,
+    "count": 442,
     "distance_km": 3013.7,
-    "moving_time_hours": 308.11,
+    "moving_time_hours": 308.53,
     "elevation_gain_meters": 16945,
     "by_type": {
       "Run": {
@@ -3543,9 +3551,9 @@
         "elevation_gain_meters": 3579
       },
       "WeightTraining": {
-        "count": 120,
+        "count": 121,
         "distance_km": 0.0,
-        "moving_time_hours": 62.14,
+        "moving_time_hours": 62.56,
         "elevation_gain_meters": 0
       },
       "Ride": {

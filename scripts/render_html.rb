@@ -19,6 +19,9 @@ ACTIVITY_ICONS = {
   'Workout' => 'heart-pulse',
   'Squash' => 'circle-dot',
   'VirtualRide' => 'bike',
+  'Volleyball' => 'volleyball',
+  'RockClimbing' => 'mountain',
+  'AlpineSki' => 'mountain-snow',
   'VirtualRun' => 'footprints'
 }.freeze
 

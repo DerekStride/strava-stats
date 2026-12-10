@@ -92,8 +92,17 @@ Uses [Lucide](https://lucide.dev) icons:
 | Ride | bike |
 | Weight Training | dumbbell |
 | Swim | waves |
-| Yoga | flower |
+| Yoga | flower-2 |
 | Hike | mountain |
+| Walk | footprints |
+| Workout | heart-pulse |
+| Squash | circle-dot |
+| Virtual Ride | bike |
+| Virtual Run | footprints |
+| Volleyball | volleyball |
+| Rock Climbing | mountain |
+| Alpine Skiing | mountain-snow |
+| Unmapped activity | activity |
 
 ## Preview
 
